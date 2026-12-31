@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Unpacked Tampermonkey extension: third-party proprietary code, do not redistribute
+/extension/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Local environment files
+.env
+.env.*
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
